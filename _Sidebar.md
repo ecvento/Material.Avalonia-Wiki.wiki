@@ -9,6 +9,14 @@ Avalonia.Material 2.5 русский
 
 Avalonia.Material 3.0 ru
 
+[Переопределение цветов в теме](https://github.com/ecvento/Material.Avalonia-Wiki/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%82%D0%B5%D0%BC%D0%B5)
+* [Установка начальной темы](https://github.com/ecvento/Material.Avalonia-Wiki/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%82%D0%B5%D0%BC%D0%B5#%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9-%D1%82%D0%B5%D0%BC%D1%8B)
+* [ITheme манипуляции](https://github.com/ecvento/Material.Avalonia-Wiki/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%82%D0%B5%D0%BC%D0%B5#itheme-%D0%BC%D0%B0%D0%BD%D0%B8%D0%BF%D1%83%D0%BB%D1%8F%D1%86%D0%B8%D0%B8)
+* [Поиск экземпляра MaterialTheme(Base)](https://github.com/ecvento/Material.Avalonia-Wiki/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%82%D0%B5%D0%BC%D0%B5#%D0%BF%D0%BE%D0%B8%D1%81%D0%BA-%D1%8D%D0%BA%D0%B7%D0%B5%D0%BC%D0%BF%D0%BB%D1%8F%D1%80%D0%B0-materialthemebase)
+* [Применение темы при запуске](https://github.com/ecvento/Material.Avalonia-Wiki/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%82%D0%B5%D0%BC%D0%B5#%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5-%D1%82%D0%B5%D0%BC%D1%8B-%D0%BF%D1%80%D0%B8-%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B5)
+* [Переопределение цветов](https://github.com/ecvento/Material.Avalonia-Wiki/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%82%D0%B5%D0%BC%D0%B5#%D0%BF%D0%B5%D1%80%D0%B5%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2)
+* [Словарь кистей](https://github.com/ecvento/Material.Avalonia-Wiki/wiki/%D0%9F%D0%B5%D1%80%D0%B5%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2-%D0%B2-%D1%82%D0%B5%D0%BC%D0%B5#%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C-%D0%BA%D0%B8%D1%81%D1%82%D0%B5%D0%B9)
+
 [Кнопки](https://github.com/ecvento/Material.Avalonia-Wiki/wiki/%D0%9A%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8-3.0)
 * [Классы стилей цветов](https://github.com/ecvento/Material.Avalonia-Wiki/wiki/%D0%9A%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8-3.0#%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B-%D1%81%D1%82%D0%B8%D0%BB%D0%B5%D0%B9-%D1%86%D0%B2%D0%B5%D1%82%D0%B0)
 * [Темы кнопок](https://github.com/ecvento/Material.Avalonia-Wiki/wiki/%D0%9A%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8-3.0#%D1%82%D0%B5%D0%BC%D1%8B-%D0%BA%D0%BD%D0%BE%D0%BF%D0%BE%D0%BA)
